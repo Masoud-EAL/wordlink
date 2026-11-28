@@ -1,9 +1,31 @@
 # WordLink
 
-WordLink is a word learning app that helps users improve their reading and vocabulary skills.
+**[wordlink.au](https://wordlink.au)**
 
-This repository serves as the canonical URL for the WordLink app. Visiting [masoud-eal.github.io/wordlink](https://masoud-eal.github.io/wordlink/) redirects to the full app hosted at [LearntoRead](https://masoud-eal.github.io/LearntoRead/).
+WordLink is free practice for anyone learning to read and write English,
+from the very first letters. Every word has a picture and a voice,
+instructions are short, and buttons are large, so a learner who cannot
+read yet can still find the way.
 
-## About
+It runs in the browser with no sign up and nothing to buy. You can add it
+to your phone's home screen like an app, and it keeps working offline
+after the first visit.
 
-WordLink / LearntoRead is an educational tool designed to support reading development. The source code and full application live in the [LearntoRead repository](https://github.com/Masoud-EAL/LearntoRead).
+## What is in it
+
+- **Letters and sounds**: the alphabet, letter sounds in real words, and
+  reading words from short vowels up to blends and spelling patterns.
+- **Reading sentences** at two levels.
+- **Tracing**: letters, numbers, everyday words and your own name.
+- **Games** for vocabulary, listening, speaking, reading, writing,
+  grammar, numbers, translation and everyday life.
+- **Test Yourself**: short checks that show what to practise next.
+- **Level Check**: a placement check for teachers, with a report.
+- **Teacher Game**: a class plays together on their phones with a room
+  code, using the built in games or a teacher's own questions.
+- **First language support** in eleven languages.
+- **Audio at three speeds**.
+
+The [About page](https://wordlink.au/about.html) lists every game.
+
+See `LICENSE` for terms of use.
