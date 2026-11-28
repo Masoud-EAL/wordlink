@@ -66,13 +66,14 @@ About 60 games, each on its own page:
 ### For teachers and classes
 - **Teacher Game**: the class joins a room on their phones with a code or
   QR code, using the built-in games or a teacher's own question banks.
-- **Solo mode**: any game can be played alone at your own pace.
-- **Guide pages** on tracing, sound words and the reading games.
+
 
 ### For every learner
 - **First language support** in Dari, Persian, Pashto, Vietnamese,
   Chinese, Urdu, Khmer, Burmese, Hindi, Arabic and Thai.
 - **Audio at three speeds**.
+- **Solo mode**: any game can be played alone at your own pace.
+- **Guide pages** on tracing, sound words and the reading games.
 
 The [About page](https://wordlink.au/about.html) lists every game with a
 line on what it does.
